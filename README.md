@@ -143,7 +143,7 @@ it is invisible to them and every send fails after a few seconds.
 sudo sh tools/bt-single-advertising.sh on
 ```
 
-which runs:
+The script is in this repository, not in the release zip. Without it, run the same commands by hand:
 
 ```bash
 sudo defaults write /Library/Preferences/com.apple.MobileBluetooth.debug LE -dict SupportsMultipleAdvertising -bool false
